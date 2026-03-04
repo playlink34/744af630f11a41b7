@@ -1,0 +1,379 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.13,0:00:23.01,Default,,0,0,0,,[BARKING]
+Dialogue: 0,0:00:24.33,0:00:25.69,Default,,0,0,0,,[G ROWLS]
+Dialogue: 0,0:00:25.89,0:00:27.41,Default,,0,0,0,,[WHIMPERING]
+Dialogue: 0,0:00:33.05,0:00:34.01,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:00:34.09,0:00:35.45,Default,,0,0,0,,[TIRES SCREECHING]
+Dialogue: 0,0:00:39.73,0:00:41.77,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:00:41.85,0:00:44.41,Default,,0,0,0,,THAT'S RIGHT.\NJOHNNY RANCID'S BACK.
+Dialogue: 0,0:00:46.25,0:00:49.25,Default,,0,0,0,,VICTIMS, MEET MY DOG REX.
+Dialogue: 0,0:00:49.33,0:00:51.69,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:00:51.97,0:00:54.09,Default,,0,0,0,,REX, MEET LUNCH.
+Dialogue: 0,0:00:57.21,0:00:59.13,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:01:00.85,0:01:02.45,Default,,0,0,0,,[ALL SCREAMING]
+Dialogue: 0,0:01:11.57,0:01:12.93,Default,,0,0,0,,RUN FOR YOUR LIVES!
+Dialogue: 0,0:01:13.01,0:01:14.73,Default,,0,0,0,,RUN FROM MY DOGGIE!
+Dialogue: 0,0:01:14.81,0:01:17.05,Default,,0,0,0,,[SCREAMING, CRYING]
+Dialogue: 0,0:01:25.81,0:01:27.97,Default,,0,0,0,,WE'RE SHUTTING YOU DOWN,\NJOHNNY.
+Dialogue: 0,0:01:28.05,0:01:29.89,Default,,0,0,0,,AND YOUR LITTLE DOG, TOO.
+Dialogue: 0,0:01:29.97,0:01:32.57,Default,,0,0,0,,ANYBODY GOT\NA GIGANTIC ROLLED UP NEWSPAPER?
+Dialogue: 0,0:01:35.17,0:01:37.69,Default,,0,0,0,,REX, SIC 'EM!
+Dialogue: 0,0:01:44.61,0:01:46.93,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:01:49.09,0:01:50.45,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:01:54.65,0:01:56.01,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:05.93,0:02:08.69,Default,,0,0,0,,IJ' TEEN TITANS, GO IJ'
+Dialogue: 0,0:02:14.53,0:02:15.45,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:19.89,0:02:21.17,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:31.13,0:02:33.57,Default,,0,0,0,,IJ' TEEN TITANS, GO IJ'
+Dialogue: 0,0:02:34.85,0:02:36.81,Default,,0,0,0,,IJ' 1, 2, 3, 4, GO {\i1}H'{\i0}
+Dialogue: 0,0:02:36.89,0:02:38.01,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:41.41,0:02:42.45,Default,,0,0,0,,[SNARLING]
+Dialogue: 0,0:02:42.53,0:02:44.01,Default,,0,0,0,,TITANS, GO!
+Dialogue: 0,0:02:52.01,0:02:52.97,Default,,0,0,0,,[ALL GASPING]
+Dialogue: 0,0:03:02.37,0:03:04.41,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:03:10.33,0:03:12.45,Default,,0,0,0,,[ENGINE REVVING]
+Dialogue: 0,0:03:12.53,0:03:13.69,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:03:14.01,0:03:15.29,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:03:15.37,0:03:17.17,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:03:17.25,0:03:18.93,Default,,0,0,0,,SMOOTH MOVE, BIRD BOY!
+Dialogue: 0,0:03:19.01,0:03:20.33,Default,,0,0,0,,MY DOG IS KICKIN' YOUR--
+Dialogue: 0,0:03:20.41,0:03:22.69,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:03:34.01,0:03:36.25,Default,,0,0,0,,STARFIRE, RAVEN,\NLET HIM HAVE IT.
+Dialogue: 0,0:03:36.33,0:03:39.25,Default,,0,0,0,,[ENGINE REVVING]
+Dialogue: 0,0:03:39.33,0:03:40.45,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:03:40.53,0:03:42.29,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:03:42.37,0:03:43.69,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:03:43.77,0:03:44.85,Default,,0,0,0,,DOWN, BOY!
+Dialogue: 0,0:03:44.93,0:03:47.53,Default,,0,0,0,,HEEL!\NHEEL!
+Dialogue: 0,0:03:50.13,0:03:51.93,Default,,0,0,0,,ON MY WORLD,\NSUCH A PET WOULD MERELY
+Dialogue: 0,0:03:52.01,0:03:53.25,Default,,0,0,0,,BE CONSIDERED PLAYFUL.
+Dialogue: 0,0:03:53.49,0:03:55.29,Default,,0,0,0,,THEN LET'S PLAY.
+Dialogue: 0,0:03:55.37,0:03:56.61,Default,,0,0,0,,[RAVEN WHISTLES]
+Dialogue: 0,0:03:57.97,0:03:59.09,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:04:01.89,0:04:03.09,Default,,0,0,0,,FETCH.
+Dialogue: 0,0:04:10.77,0:04:11.93,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:04:20.53,0:04:22.13,Default,,0,0,0,,BEAST BOY, WHERE'S JOHNNY?
+Dialogue: 0,0:04:22.21,0:04:24.69,Default,,0,0,0,,UM, I THOUGHT YOU HAD HIM?
+Dialogue: 0,0:04:25.05,0:04:26.53,Default,,0,0,0,,[ALL GROANING]
+Dialogue: 0,0:04:28.25,0:04:29.45,Default,,0,0,0,,[ROBIN]\NOKAY, TEAM,
+Dialogue: 0,0:04:29.53,0:04:31.21,Default,,0,0,0,,{\i1}JOHNNY RANCID'S\NSTILL ON THE LOOSE.{\i0}
+Dialogue: 0,0:04:31.29,0:04:33.17,Default,,0,0,0,,I'LL CHECK THE SCANNERS,\NWHILE--HUH?
+Dialogue: 0,0:04:33.25,0:04:34.33,Default,,0,0,0,,[ALL GASP]
+Dialogue: 0,0:04:38.13,0:04:39.73,Default,,0,0,0,,OH, DUDE.
+Dialogue: 0,0:04:46.77,0:04:49.37,Default,,0,0,0,,THERE WAS A PARTY\NAND WE WERE NOT INVITED?
+Dialogue: 0,0:04:49.45,0:04:51.93,Default,,0,0,0,,A PARTY?\NMORE LIKE A TORNADO.
+Dialogue: 0,0:04:52.01,0:04:53.89,Default,,0,0,0,,A TORNADO WITH TEETH.
+Dialogue: 0,0:04:53.97,0:04:56.69,Default,,0,0,0,,YO, WHO'S BEEN CHEWIN'\NON MY GAME STATION?
+Dialogue: 0,0:04:58.09,0:04:59.37,Default,,0,0,0,,I'LL TRACK DOWN RANCID.
+Dialogue: 0,0:04:59.45,0:05:02.21,Default,,0,0,0,,YOU GUYS TRACK DOWN\NWHATEVER DID THIS.
+Dialogue: 0,0:05:03.53,0:05:06.05,Default,,0,0,0,,[PINGING]
+Dialogue: 0,0:05:06.13,0:05:08.65,Default,,0,0,0,,SENSORS AREN'T PICKIN' UP\NANYTHING BUT A FEW BUGS.
+Dialogue: 0,0:05:08.73,0:05:09.97,Default,,0,0,0,,ANY OF Y'ALL GOT A CLUE
+Dialogue: 0,0:05:10.05,0:05:11.13,Default,,0,0,0,,WHAT WE'RE SUPPOSED\NTO BE LOOKIN' FOR?
+Dialogue: 0,0:05:11.21,0:05:12.61,Default,,0,0,0,,-NO.\N-MM-MMM.
+Dialogue: 0,0:05:14.09,0:05:15.73,Default,,0,0,0,,ME?
+Dialogue: 0,0:05:15.81,0:05:16.97,Default,,0,0,0,,NO.
+Dialogue: 0,0:05:17.05,0:05:18.21,Default,,0,0,0,,WHY WOULD I?
+Dialogue: 0,0:05:19.57,0:05:22.09,Default,,0,0,0,,[SCREAMS]\N{\i1}|{\i0} SAW A TENTACLE!
+Dialogue: 0,0:05:22.17,0:05:23.33,Default,,0,0,0,,MOVE!
+Dialogue: 0,0:05:24.01,0:05:25.21,Default,,0,0,0,,EEK!
+Dialogue: 0,0:05:28.81,0:05:30.69,Default,,0,0,0,,WHAT IS THE MEANING OF--MMM!
+Dialogue: 0,0:05:31.09,0:05:32.89,Default,,0,0,0,,YOU GOTTA HELP ME.
+Dialogue: 0,0:05:33.37,0:05:35.17,Default,,0,0,0,,I KNOW WHO TRASHED THE TOWER.
+Dialogue: 0,0:05:35.25,0:05:36.29,Default,,0,0,0,,YOU DO?
+Dialogue: 0,0:05:36.37,0:05:38.37,Default,,0,0,0,,AND WE CAN'T\NLET ANYBODY FIND HIM.
+Dialogue: 0,0:05:38.45,0:05:41.65,Default,,0,0,0,,OKAY, REMEMBER WHEN KILLER MOTH\NMADE AN ARMY OF MUTANT MOTHS
+Dialogue: 0,0:05:41.73,0:05:43.41,Default,,0,0,0,,{\i1}AND FORCED ROBIN\NTO TAKE HIS DAUGHTER TO PROM,{\i0}
+Dialogue: 0,0:05:43.49,0:05:45.21,Default,,0,0,0,,{\i1}AND HE WAS LIKE, "NAH!"\NAND YOU WERE LIKE, [GROWLS]{\i0}
+Dialogue: 0,0:05:45.29,0:05:47.33,Default,,0,0,0,,{\i1}AND ROBIN WAS LIKE, [GROANS]{\i0}
+Dialogue: 0,0:05:47.41,0:05:48.73,Default,,0,0,0,,{\i1}BUT THEN WE FOUND KILLER MOTH.{\i0}
+Dialogue: 0,0:05:48.81,0:05:50.97,Default,,0,0,0,,{\i1}AND I WAS LIKE, "DUDE."\NAND RAVEN WAS LIKE, [ZAPPING{\i0} NOISE]
+Dialogue: 0,0:05:51.05,0:05:52.65,Default,,0,0,0,,{\i1}AND CYBORG WAS LIKE, "BOOYAH!"{\i0}
+Dialogue: 0,0:05:52.73,0:05:53.77,Default,,0,0,0,,{\i1}AND WE KICKED HIS BUTT,{\i0}
+Dialogue: 0,0:05:53.85,0:05:54.89,Default,,0,0,0,,{\i1}AND THE MUTANT MOTHS\NTURNED BACK{\i0}
+Dialogue: 0,0:05:54.97,0:05:56.73,Default,,0,0,0,,{\i1}INTO THESE\NCUTE LITTLE WORMIE THINGS?{\i0}
+Dialogue: 0,0:06:00.33,0:06:02.21,Default,,0,0,0,,UM... YES.
+Dialogue: 0,0:06:02.29,0:06:04.97,Default,,0,0,0,,WELL, EVEN THOUGH\NYOU GUYS TOLD ME NOT TO,
+Dialogue: 0,0:06:05.05,0:06:07.21,Default,,0,0,0,,I SORT OF KEPT ONE OF THEM\NAS A PET.
+Dialogue: 0,0:06:07.29,0:06:09.73,Default,,0,0,0,,STARFIRE, MEET SILKIE.
+Dialogue: 0,0:06:10.37,0:06:11.49,Default,,0,0,0,,[CHIRPING]
+Dialogue: 0,0:06:13.25,0:06:15.33,Default,,0,0,0,,YOU GOTTA ADMIT,\NHE'S KIND OF CUTE.
+Dialogue: 0,0:06:15.41,0:06:17.21,Default,,0,0,0,,IN A BEADY-EYED,\NMAGGOTY SORT OF WAY.
+Dialogue: 0,0:06:17.29,0:06:18.37,Default,,0,0,0,,UM...
+Dialogue: 0,0:06:18.45,0:06:20.29,Default,,0,0,0,,YOU HAVE\NTO TAKE CARE OF HIM FOR ME.
+Dialogue: 0,0:06:20.37,0:06:21.45,Default,,0,0,0,,I Do?
+Dialogue: 0,0:06:21.53,0:06:22.49,Default,,0,0,0,,IT'S JUST A MATTER OF TIME
+Dialogue: 0,0:06:22.57,0:06:24.81,Default,,0,0,0,,BEFORE CYBORG AND RAVEN\NSEARCH MY ROOM.
+Dialogue: 0,0:06:24.89,0:06:27.13,Default,,0,0,0,,IF THEY FIND HIM,\NTHEY'LL MAKE ME GET RID OF HIM.
+Dialogue: 0,0:06:27.21,0:06:28.49,Default,,0,0,0,,THEY WILL?
+Dialogue: 0,0:06:28.57,0:06:30.69,Default,,0,0,0,,PLEASE.\NlT'LL BE OUR SECRET.
+Dialogue: 0,0:06:30.77,0:06:33.61,Default,,0,0,0,,I DO NOT LIKE\NTO KEEP SECRETS FROM MY FRIENDS.
+Dialogue: 0,0:06:33.69,0:06:36.01,Default,,0,0,0,,COME ON, STAR.\NI NEED YOU.
+Dialogue: 0,0:06:36.09,0:06:37.93,Default,,0,0,0,,SILKIE NEEDS YOU.
+Dialogue: 0,0:06:38.37,0:06:40.13,Default,,0,0,0,,BUT, BUT...
+Dialogue: 0,0:06:40.21,0:06:41.33,Default,,0,0,0,,[SIGHS]
+Dialogue: 0,0:06:41.97,0:06:43.33,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:06:43.73,0:06:45.13,Default,,0,0,0,,[GURGLING]
+Dialogue: 0,0:06:46.49,0:06:47.81,Default,,0,0,0,,OH.
+Dialogue: 0,0:07:09.77,0:07:12.45,Default,,0,0,0,,HELLO, MY LITTLE BUMGORF.
+Dialogue: 0,0:07:12.53,0:07:13.49,Default,,0,0,0,,[KNOCKING]
+Dialogue: 0,0:07:13.57,0:07:15.13,Default,,0,0,0,,QUICK, THEY'RE COMING.\NYOU'VE GOTTA GET OUT OF HERE.
+Dialogue: 0,0:07:15.21,0:07:16.25,Default,,0,0,0,,[YELPS]
+Dialogue: 0,0:07:18.81,0:07:20.33,Default,,0,0,0,,HELLO, BEAST BOY.
+Dialogue: 0,0:07:20.41,0:07:21.97,Default,,0,0,0,,MIND IF WE HAVE A LOOK AROUND?
+Dialogue: 0,0:07:22.05,0:07:25.17,Default,,0,0,0,,COME ON IN.\NI HAVE NOTHING TO HIDE.
+Dialogue: 0,0:07:28.49,0:07:30.73,Default,,0,0,0,,[CRYING]
+Dialogue: 0,0:07:32.37,0:07:34.53,Default,,0,0,0,,OH, WEEP NOT, SMALL ONE.
+Dialogue: 0,0:07:34.61,0:07:38.57,Default,,0,0,0,,YOUR KENORFKA STARFIRE IS HERE\NTO ATTEND YOUR EVERY NEED.
+Dialogue: 0,0:07:38.65,0:07:40.77,Default,,0,0,0,,[CRYING]
+Dialogue: 0,0:07:40.85,0:07:42.65,Default,,0,0,0,,YOU ARE TOO WARM?
+Dialogue: 0,0:07:42.73,0:07:43.85,Default,,0,0,0,,TOO COLD?
+Dialogue: 0,0:07:43.93,0:07:45.65,Default,,0,0,0,,HAVE YOU THE GAS?
+Dialogue: 0,0:07:45.73,0:07:47.05,Default,,0,0,0,,[CRYING]
+Dialogue: 0,0:07:48.81,0:07:49.93,Default,,0,0,0,,[BURPS]
+Dialogue: 0,0:07:51.41,0:07:52.45,Default,,0,0,0,,[CRYING]
+Dialogue: 0,0:07:52.53,0:07:54.85,Default,,0,0,0,,OH, WHAT TROUBLES YOU?
+Dialogue: 0,0:07:54.93,0:07:57.21,Default,,0,0,0,,PERHAPS YOU REQUIRE A BATH?
+Dialogue: 0,0:07:57.29,0:07:58.61,Default,,0,0,0,,[SLURPING]
+Dialogue: 0,0:08:00.97,0:08:02.33,Default,,0,0,0,,[GAGGING]
+Dialogue: 0,0:08:03.65,0:08:05.25,Default,,0,0,0,,[CRYING]
+Dialogue: 0,0:08:05.53,0:08:07.81,Default,,0,0,0,,[GASPS]\NYOU ARE HUNGRY.
+Dialogue: 0,0:08:12.05,0:08:14.21,Default,,0,0,0,,PLEASE, WHAT DO SILKIES EAT?
+Dialogue: 0,0:08:14.29,0:08:17.37,Default,,0,0,0,,FRUIT? CEREAL? TOAST?
+Dialogue: 0,0:08:17.45,0:08:19.49,Default,,0,0,0,,CAN DY? CELERY? STEAK?
+Dialogue: 0,0:08:19.57,0:08:21.49,Default,,0,0,0,,NACHOS? MUSTARD? RUTABAGA?
+Dialogue: 0,0:08:21.57,0:08:22.53,Default,,0,0,0,,TOFU?
+Dialogue: 0,0:08:23.21,0:08:26.01,Default,,0,0,0,,OH, YOU MUST EAT SOMETHING.
+Dialogue: 0,0:08:26.65,0:08:28.69,Default,,0,0,0,,[GASPS]\NZORKA BERRIES!
+Dialogue: 0,0:08:29.21,0:08:31.77,Default,,0,0,0,,NO CREATURE CAN RESIST\NTHE DELICIOUS BITTERNESS
+Dialogue: 0,0:08:31.85,0:08:34.21,Default,,0,0,0,,OF ZORKA BERRIES\NFROM MY HOME PLANET TAMARAN.
+Dialogue: 0,0:08:39.49,0:08:40.81,Default,,0,0,0,,MMM...
+Dialogue: 0,0:08:44.33,0:08:45.57,Default,,0,0,0,,GOOD SILKIE.
+Dialogue: 0,0:08:45.65,0:08:47.09,Default,,0,0,0,,YOU MAY CONSUME YOUR FILL
+Dialogue: 0,0:08:47.17,0:08:50.41,Default,,0,0,0,,WHILE STARFIRE\NOBTAINS A FRESH BLANKIE.
+Dialogue: 0,0:08:54.97,0:08:56.17,Default,,0,0,0,,[HUMMING]
+Dialogue: 0,0:09:03.37,0:09:05.05,Default,,0,0,0,,[G LASS SHATTERS]
+Dialogue: 0,0:09:05.13,0:09:06.73,Default,,0,0,0,,[GASPS]\NSILKIE?
+Dialogue: 0,0:09:19.29,0:09:21.13,Default,,0,0,0,,[BELCHES]
+Dialogue: 0,0:09:22.33,0:09:24.09,Default,,0,0,0,,MY LITTLE BUMGORF.
+Dialogue: 0,0:09:24.17,0:09:26.09,Default,,0,0,0,,WHY ARE YOU SO BIG?
+Dialogue: 0,0:09:26.17,0:09:27.65,Default,,0,0,0,,[BURPS]
+Dialogue: 0,0:09:29.65,0:09:31.73,Default,,0,0,0,,[GASPS]\NTHE ZORKA BERRIES!
+Dialogue: 0,0:09:31.81,0:09:34.89,Default,,0,0,0,,MY ALIEN FOOD HAS CAUSED YOU\NTO MUTATE EVEN FURTHER.
+Dialogue: 0,0:09:36.37,0:09:38.05,Default,,0,0,0,,YES, MORE BURPING NOW, PLEASE.
+Dialogue: 0,0:09:38.13,0:09:39.69,Default,,0,0,0,,YOU MUST UN-EAT THE BERRIES
+Dialogue: 0,0:09:39.77,0:09:40.97,Default,,0,0,0,,AND REGAIN YOUR SMALLNESS
+Dialogue: 0,0:09:41.05,0:09:42.17,Default,,0,0,0,,BEFORE CYBORG AND RAVEN\NCOME TO SEARCH MY--
+Dialogue: 0,0:09:42.25,0:09:43.21,Default,,0,0,0,,[KNOCKING]
+Dialogue: 0,0:09:43.29,0:09:44.33,Default,,0,0,0,,[WINCES]
+Dialogue: 0,0:09:46.77,0:09:50.93,Default,,0,0,0,,FRIENDS...THERE IS SOMETHING\NWITH WHICH I CAN HELP YOU?
+Dialogue: 0,0:09:51.01,0:09:52.57,Default,,0,0,0,,YOU'RE SUPPOSED\NTO BE HELPING US
+Dialogue: 0,0:09:52.65,0:09:54.53,Default,,0,0,0,,FIND OUR MYSTERIOUS\NHOUSEGUEST.
+Dialogue: 0,0:09:54.61,0:09:56.29,Default,,0,0,0,,WE TURNED THE TOWER\NUPSIDE DOWN.
+Dialogue: 0,0:09:56.37,0:09:57.73,Default,,0,0,0,,ONLY PLACE\NWE HAVEN'T CHECKED lS--
+Dialogue: 0,0:09:57.81,0:09:59.05,Default,,0,0,0,,MY ROOM...
+Dialogue: 0,0:09:59.13,0:10:00.81,Default,,0,0,0,,NEED NOT BE SEARCHED.
+Dialogue: 0,0:10:00.89,0:10:02.37,Default,,0,0,0,,I HAVE EXAMINED IT THOROUGHLY,
+Dialogue: 0,0:10:02.45,0:10:03.85,Default,,0,0,0,,AND THERE IS NO SIGN OF--
+Dialogue: 0,0:10:03.93,0:10:05.33,Default,,0,0,0,,[CHEWING]
+Dialogue: 0,0:10:05.41,0:10:06.65,Default,,0,0,0,,[LAUGHS NERVOUSLY]
+Dialogue: 0,0:10:08.93,0:10:10.77,Default,,0,0,0,,PLEASE! YOU MUST NOT--
+Dialogue: 0,0:10:10.85,0:10:13.57,Default,,0,0,0,,SEE MY DWELLING\NIN THIS CONDITION.
+Dialogue: 0,0:10:16.09,0:10:18.09,Default,,0,0,0,,IT IS VERY MESSY.
+Dialogue: 0,0:10:18.17,0:10:19.49,Default,,0,0,0,,THIS IS MESSY?
+Dialogue: 0,0:10:19.57,0:10:21.29,Default,,0,0,0,,GIRL, HAVE YOU SEEN\NBEAST BOY'S ROOM?
+Dialogue: 0,0:10:21.37,0:10:26.21,Default,,0,0,0,,SO, YOU AND THE CURTAINS\NHAD SOME SORT OF ARGUMENT?
+Dialogue: 0,0:10:27.53,0:10:28.89,Default,,0,0,0,,UH... YES.
+Dialogue: 0,0:10:28.97,0:10:31.01,Default,,0,0,0,,TODAY IS GORB-GORB,
+Dialogue: 0,0:10:31.09,0:10:33.89,Default,,0,0,0,,THE TAMARANEAN FESTIVAL\NOF BERATING DRAPERY.
+Dialogue: 0,0:10:33.97,0:10:35.57,Default,,0,0,0,,STUPID CURTAINS!
+Dialogue: 0,0:10:40.25,0:10:41.41,Default,,0,0,0,,ALIENS.
+Dialogue: 0,0:10:41.49,0:10:43.41,Default,,0,0,0,,[swans]\NWELL, THERE'S NOTHING HERE.
+Dialogue: 0,0:10:43.49,0:10:46.09,Default,,0,0,0,,GUESS WE'LL HAVE TO SPLIT UP\NAND START THE SEARCH OVER AGAIN.
+Dialogue: 0,0:10:46.17,0:10:47.69,Default,,0,0,0,,YOUR THINKING IS GOOD.
+Dialogue: 0,0:10:47.77,0:10:50.61,Default,,0,0,0,,PLEASE PROCEED.\NI SHALL JOIN YOU SHORTLY.
+Dialogue: 0,0:10:50.69,0:10:51.65,Default,,0,0,0,,PHEW.
+Dialogue: 0,0:10:51.73,0:10:52.97,Default,,0,0,0,,[GASPS]\NSILKIE.
+Dialogue: 0,0:10:53.05,0:10:55.89,Default,,0,0,0,,SILKIE, WHERE HAVE YOU...
+Dialogue: 0,0:10:56.53,0:10:57.49,Default,,0,0,0,,GONE?
+Dialogue: 0,0:10:59.41,0:11:01.49,Default,,0,0,0,,[QUIETLY]\NHERE, SILKIE.
+Dialogue: 0,0:11:01.57,0:11:03.45,Default,,0,0,0,,HERE, SILKIE, SILKIE.
+Dialogue: 0,0:11:03.53,0:11:06.25,Default,,0,0,0,,YOUR KENORFKA\NWISHES TO LOCATE YOU.
+Dialogue: 0,0:11:06.33,0:11:07.41,Default,,0,0,0,,STARFIRE?
+Dialogue: 0,0:11:07.49,0:11:08.45,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:11:09.25,0:11:11.61,Default,,0,0,0,,UM, WHERE'S THE SOFA?
+Dialogue: 0,0:11:13.81,0:11:17.49,Default,,0,0,0,,UH, YOUR EARTHLY WAYS\NARE STRANGE.
+Dialogue: 0,0:11:17.57,0:11:21.77,Default,,0,0,0,,PLEASE, WHAT IS THIS SO-FA\NOF WHICH YOU SPEAK?
+Dialogue: 0,0:11:21.85,0:11:23.89,Default,,0,0,0,,[LAUGHS NERVOUSLY]\NBYE.
+Dialogue: 0,0:11:42.25,0:11:44.77,Default,,0,0,0,,MAN, WHATEVER THIS THING IS,\NIT'S WASTING MY TIME.
+Dialogue: 0,0:11:44.85,0:11:46.45,Default,,0,0,0,,THERE'S NOTHING IN HERE--HUH?
+Dialogue: 0,0:11:49.17,0:11:50.81,Default,,0,0,0,,[SCREECHING]
+Dialogue: 0,0:11:50.89,0:11:52.09,Default,,0,0,0,,[CYBORG SCREAMS]
+Dialogue: 0,0:11:54.17,0:11:55.53,Default,,0,0,0,,CYBORG!
+Dialogue: 0,0:11:59.61,0:12:01.17,Default,,0,0,0,,AW, MAN.
+Dialogue: 0,0:12:03.25,0:12:05.25,Default,,0,0,0,,GIVE ME MY FOOT\NSO I CAN KICK YOUR BUTT!
+Dialogue: 0,0:12:05.33,0:12:06.73,Default,,0,0,0,,WHOA! [GRUNTS]
+Dialogue: 0,0:12:15.49,0:12:16.57,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:12:17.57,0:12:18.73,Default,,0,0,0,,[ROBIN SHOUTS]
+Dialogue: 0,0:12:24.41,0:12:25.49,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:12:26.13,0:12:27.85,Default,,0,0,0,,AZARATH, METRION--
+Dialogue: 0,0:12:27.93,0:12:29.97,Default,,0,0,0,,NO! STOP!
+Dialogue: 0,0:12:30.05,0:12:32.29,Default,,0,0,0,,[GASPING]
+Dialogue: 0,0:12:32.37,0:12:35.61,Default,,0,0,0,,DO NOT HARM SILKIE!\NHE IS MY BUMGORF!
+Dialogue: 0,0:12:35.69,0:12:37.09,Default,,0,0,0,,STARFIRE?
+Dialogue: 0,0:12:37.17,0:12:39.01,Default,,0,0,0,,WHAT'S A BUMGORF?
+Dialogue: 0,0:12:39.09,0:12:40.89,Default,,0,0,0,,THAT'S SILKIE?
+Dialogue: 0,0:12:40.97,0:12:43.25,Default,,0,0,0,,DUDE, WHAT HAVE YOU\NBEEN FEEDING HIM?
+Dialogue: 0,0:12:43.85,0:12:46.05,Default,,0,0,0,,[BURPS]
+Dialogue: 0,0:12:46.13,0:12:47.73,Default,,0,0,0,,[LAUGHS NERVOUSLY]
+Dialogue: 0,0:12:47.81,0:12:50.37,Default,,0,0,0,,[STARFIRE] TRUTH--\NSILKIE IS A MUTANT MONSTER
+Dialogue: 0,0:12:50.45,0:12:52.45,Default,,0,0,0,,CREATED BY THE EVIL KILLER MOTH.
+Dialogue: 0,0:12:52.53,0:12:56.29,Default,,0,0,0,,BUT THAT DOES NOT MAKE HIM\NA BAD MUTANT MONSTER.
+Dialogue: 0,0:12:56.81,0:12:58.65,Default,,0,0,0,,HE ATTACKED CYBORG.
+Dialogue: 0,0:12:58.73,0:13:00.37,Default,,0,0,0,,HE ATE MY BEST LEG.
+Dialogue: 0,0:13:00.69,0:13:03.49,Default,,0,0,0,,AND I AM SURE\NHE IS VERY SORRY FOR THAT.
+Dialogue: 0,0:13:04.89,0:13:06.61,Default,,0,0,0,,[LAUGHS NERVOUSLY]
+Dialogue: 0,0:13:06.69,0:13:08.05,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:13:08.13,0:13:11.57,Default,,0,0,0,,[CHOMPING]
+Dialogue: 0,0:13:11.65,0:13:12.65,Default,,0,0,0,,HEY!
+Dialogue: 0,0:13:15.21,0:13:16.17,Default,,0,0,0,,WHAT?
+Dialogue: 0,0:13:16.25,0:13:19.01,Default,,0,0,0,,I'M NOT THE ONE WHO FED HIM\NRADIOACTIVE SPACE BERRIES.
+Dialogue: 0,0:13:19.09,0:13:20.29,Default,,0,0,0,,[SLURPING]
+Dialogue: 0,0:13:25.17,0:13:27.49,Default,,0,0,0,,I'M SORRY, STARFIRE,\NBUT HE HAS TO GO.
+Dialogue: 0,0:13:42.97,0:13:44.25,Default,,0,0,0,,[PURRING]
+Dialogue: 0,0:13:44.33,0:13:47.57,Default,,0,0,0,,NO, SILKIE,\NIT IS NOT TIME FOR A BATH.
+Dialogue: 0,0:13:47.65,0:13:51.29,Default,,0,0,0,,IT IS TIME...\NFOR ME TO LEAVE YOU.
+Dialogue: 0,0:13:52.73,0:13:54.37,Default,,0,0,0,,THIS IS YOUR NEW HOME.
+Dialogue: 0,0:13:54.45,0:13:57.45,Default,,0,0,0,,YOU WILL BE HAPPY.\NNO ONE WILL HARM YOU.
+Dialogue: 0,0:13:57.53,0:13:59.49,Default,,0,0,0,,AND THERE ARE\NMANY STRANGE OBJECTS
+Dialogue: 0,0:13:59.57,0:14:01.33,Default,,0,0,0,,FOR YOU TO INGEST.
+Dialogue: 0,0:14:08.41,0:14:09.57,Default,,0,0,0,,OH...
+Dialogue: 0,0:14:10.37,0:14:13.09,Default,,0,0,0,,FAREWELL, MY BELOVED SILKIE.
+Dialogue: 0,0:14:16.41,0:14:18.77,Default,,0,0,0,,[WHINING]
+Dialogue: 0,0:14:19.49,0:14:22.21,Default,,0,0,0,,NO. I AM VERY SORRY,
+Dialogue: 0,0:14:22.29,0:14:24.53,Default,,0,0,0,,BUT YOU MUST NOT FOLLOW.
+Dialogue: 0,0:14:25.65,0:14:28.25,Default,,0,0,0,,[WHINING]
+Dialogue: 0,0:14:33.85,0:14:35.89,Default,,0,0,0,,NO... PLEASE.
+Dialogue: 0,0:14:36.17,0:14:37.77,Default,,0,0,0,,I CANNOT STAY.
+Dialogue: 0,0:14:37.85,0:14:40.57,Default,,0,0,0,,YOU MUST LET ME GO.
+Dialogue: 0,0:14:44.69,0:14:46.41,Default,,0,0,0,,OH, FORGIVE ME.
+Dialogue: 0,0:14:46.49,0:14:47.89,Default,,0,0,0,,[sosmue]
+Dialogue: 0,0:14:53.85,0:14:56.53,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:14:58.41,0:14:59.93,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:15:00.01,0:15:02.41,Default,,0,0,0,,[ROBIN] TRUST ME, JOHNNY,\NTHIS WON'T SEEM FUNNY
+Dialogue: 0,0:15:02.49,0:15:04.29,Default,,0,0,0,,WHEN YOU'RE\NPAYING FOR IT IN JAIL.
+Dialogue: 0,0:15:04.37,0:15:06.53,Default,,0,0,0,,YOU'RE THE ONE\NWHO'S GONNA PAY, BIRD BOY.
+Dialogue: 0,0:15:06.61,0:15:08.49,Default,,0,0,0,,YOU LOSERS TRASHED MY DOG,
+Dialogue: 0,0:15:08.57,0:15:10.89,Default,,0,0,0,,SO I WENT OUT\NAND GOT ME A MONSTER.
+Dialogue: 0,0:15:10.97,0:15:12.49,Default,,0,0,0,,[STOMPING]
+Dialogue: 0,0:15:12.57,0:15:13.85,Default,,0,0,0,,SILKIE?
+Dialogue: 0,0:15:16.97,0:15:19.97,Default,,0,0,0,,SAY HELLO TO REXZILLA.
+Dialogue: 0,0:15:22.33,0:15:24.01,Default,,0,0,0,,DESTROY!
+Dialogue: 0,0:15:27.57,0:15:29.25,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:15:31.17,0:15:32.61,Default,,0,0,0,,[ALL GASP]
+Dialogue: 0,0:15:34.21,0:15:35.25,Default,,0,0,0,,SILKIE!
+Dialogue: 0,0:15:35.33,0:15:38.33,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:15:38.41,0:15:41.49,Default,,0,0,0,,HIS NAME IS LARVA M319,
+Dialogue: 0,0:15:41.57,0:15:43.09,Default,,0,0,0,,AND HE BELONGS TO ME,
+Dialogue: 0,0:15:43.57,0:15:44.89,Default,,0,0,0,,KILLER MOTH!
+Dialogue: 0,0:15:44.97,0:15:46.49,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:15:46.57,0:15:48.29,Default,,0,0,0,,[SCREECHES]
+Dialogue: 0,0:16:03.81,0:16:05.05,Default,,0,0,0,,STARFIRE!
+Dialogue: 0,0:16:12.53,0:16:16.61,Default,,0,0,0,,I MUST SAY,\NYOU TOOK EXCELLENT CARE OF M319.
+Dialogue: 0,0:16:16.69,0:16:18.77,Default,,0,0,0,,WHAT HAVE YOU BEEN FEEDING HIM?
+Dialogue: 0,0:16:18.85,0:16:21.29,Default,,0,0,0,,HE IS CALLED SILKIE.
+Dialogue: 0,0:16:21.37,0:16:24.29,Default,,0,0,0,,ICREATED HIM.\NITRACKED HIM DOWN.
+Dialogue: 0,0:16:24.37,0:16:26.77,Default,,0,0,0,,I'LL CALL HIM WHATEVER I PLEASE.
+Dialogue: 0,0:16:26.85,0:16:28.13,Default,,0,0,0,,AND AS FOR FOOD,
+Dialogue: 0,0:16:28.21,0:16:31.25,Default,,0,0,0,,I GUESS I'LL JUST\NHAVE TO FEED HIM YOU.
+Dialogue: 0,0:16:31.33,0:16:33.25,Default,,0,0,0,,[SCREECHES]
+Dialogue: 0,0:16:33.73,0:16:35.21,Default,,0,0,0,,SILKIE, NO!
+Dialogue: 0,0:16:44.49,0:16:45.45,Default,,0,0,0,,HUH?
+Dialogue: 0,0:16:45.53,0:16:47.81,Default,,0,0,0,,YOU LIKE MY LEG?\NWELL, CHEW ON THIS!
+Dialogue: 0,0:16:55.77,0:16:56.89,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:17:03.05,0:17:05.37,Default,,0,0,0,,FLY,\NYOU WORTHLESS MAGGOT, FLY!
+Dialogue: 0,0:17:06.41,0:17:08.49,Default,,0,0,0,,STARFIRE, NOW.
+Dialogue: 0,0:17:08.57,0:17:10.93,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:17:26.05,0:17:27.25,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:17:50.21,0:17:51.29,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:18:03.45,0:18:04.41,Default,,0,0,0,,[BOTH SHOUT]
+Dialogue: 0,0:18:19.05,0:18:20.21,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:18:27.61,0:18:29.13,Default,,0,0,0,,ROBIN.
+Dialogue: 0,0:18:29.21,0:18:31.13,Default,,0,0,0,,I MUST HELP MY FRIENDS.
+Dialogue: 0,0:18:31.21,0:18:33.65,Default,,0,0,0,,EVEN IF IT MEANS\NHARMING MY SILKIE.
+Dialogue: 0,0:18:44.81,0:18:45.97,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:18:46.53,0:18:47.73,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:18:49.57,0:18:51.37,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:18:56.69,0:18:58.33,Default,,0,0,0,,[SCREECHES]
+Dialogue: 0,0:18:58.69,0:19:00.85,Default,,0,0,0,,M319, COME!
+Dialogue: 0,0:19:01.57,0:19:03.89,Default,,0,0,0,,NO, SILKIE.\NHE IS EVIL.
+Dialogue: 0,0:19:03.97,0:19:05.81,Default,,0,0,0,,YOU BELONG WITH YOUR KENORFKA.
+Dialogue: 0,0:19:05.89,0:19:07.65,Default,,0,0,0,,YOU BELONG WITH ME.
+Dialogue: 0,0:19:07.73,0:19:09.17,Default,,0,0,0,,[MOANS]
+Dialogue: 0,0:19:11.01,0:19:12.81,Default,,0,0,0,,HERE, SILKIE, SILKIE.
+Dialogue: 0,0:19:12.89,0:19:15.45,Default,,0,0,0,,HERE, MY SWEET LITTLE MUTANT.
+Dialogue: 0,0:19:15.53,0:19:19.57,Default,,0,0,0,,UM, HERE, LARVA M319.
+Dialogue: 0,0:19:19.65,0:19:22.17,Default,,0,0,0,,COME TO PAPA.
+Dialogue: 0,0:19:22.53,0:19:24.17,Default,,0,0,0,,OH, SILKIE.
+Dialogue: 0,0:19:24.25,0:19:27.13,Default,,0,0,0,,STARFIRE HAS A BIG HUG FOR YOU.
+Dialogue: 0,0:19:27.21,0:19:28.57,Default,,0,0,0,,HEY, BIG FELLA.
+Dialogue: 0,0:19:28.65,0:19:31.41,Default,,0,0,0,,DID KILLER MOTH\NCREATE YOU IN A LAB?
+Dialogue: 0,0:19:31.49,0:19:34.37,Default,,0,0,0,,YES, HE DID.\NYES, HE DID.
+Dialogue: 0,0:19:34.45,0:19:38.41,Default,,0,0,0,,-HERE, SILKIE, SILKIE...\N-LARVA M319, LARVA M319,
+Dialogue: 0,0:19:38.49,0:19:40.53,Default,,0,0,0,,{\i1}[KILLER{\i0} MOTH]\N{\i1}IAM YOUR FATHER...{\i0}
+Dialogue: 0,0:19:40.61,0:19:42.01,Default,,0,0,0,,{\i1}[STARFIRE]\NCOME T0 STARFIRE, SILKIE.{\i0}
+Dialogue: 0,0:19:42.09,0:19:46.93,Default,,0,0,0,,{\i1}[KILLER{\i0} MOTH] {\i1}LARVA M319, JOIN ME,\NAND TOGETHER WE SHALL...{\i0}
+Dialogue: 0,0:19:47.01,0:19:49.93,Default,,0,0,0,,{\i1}GO ON A PICNIC OF SOME SORT.{\i0}
+Dialogue: 0,0:19:50.01,0:19:51.69,Default,,0,0,0,,-HERE, SILKIE, SILKIE...\N-LARVA M319...
+Dialogue: 0,0:19:52.61,0:19:55.25,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:19:58.69,0:19:59.69,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:19:59.77,0:20:00.81,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:20:02.25,0:20:03.37,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:20:13.33,0:20:14.53,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:20:14.61,0:20:16.17,Default,,0,0,0,,I GOT EATEN.
+Dialogue: 0,0:20:16.49,0:20:18.53,Default,,0,0,0,,SO NASTY.
+Dialogue: 0,0:20:18.61,0:20:20.53,Default,,0,0,0,,SWEET! MY LEG!
+Dialogue: 0,0:20:27.41,0:20:29.89,Default,,0,0,0,,-[SILKIE CRYING]\N-HUH?
+Dialogue: 0,0:20:29.97,0:20:31.93,Default,,0,0,0,,[GASPS]\NSILKIE?
+Dialogue: 0,0:20:32.69,0:20:33.69,Default,,0,0,0,,SILKIE?
+Dialogue: 0,0:20:35.65,0:20:36.89,Default,,0,0,0,,SILKIE!
+Dialogue: 0,0:20:36.97,0:20:38.69,Default,,0,0,0,,[PURRING]
+Dialogue: 0,0:20:40.93,0:20:44.05,Default,,0,0,0,,OH, HELLO,\NMY LITTLE BUMGORF.
+Dialogue: 0,0:20:46.09,0:20:49.97,Default,,0,0,0,,HE WASN'T MUTATING.\NHE WAS JUST MOLTING.
+Dialogue: 0,0:20:50.05,0:20:51.45,Default,,0,0,0,,FASCINATING.
+Dialogue: 0,0:20:51.85,0:20:52.93,Default,,0,0,0,,CAN WE GO HOME NOW?
+Dialogue: 0,0:20:53.01,0:20:55.13,Default,,0,0,0,,I NEED A SHOWER\NIN THE WORST WAY.
+Dialogue: 0,0:20:55.21,0:20:56.37,Default,,0,0,0,,[SIGHS]
+Dialogue: 0,0:20:58.37,0:21:00.29,Default,,0,0,0,,ALL RIGHT, HE CAN STAY.
+Dialogue: 0,0:21:00.37,0:21:01.53,Default,,0,0,0,,YAY!
+Dialogue: 0,0:21:01.61,0:21:03.77,Default,,0,0,0,,AS LONG AS YOU DON'T GIVE HIM\NANY MORE ALIEN FOOD.
+Dialogue: 0,0:21:03.85,0:21:07.17,Default,,0,0,0,,BUT I DO NOT KNOW\NWHAT ELSE TO FEED HIM.
+Dialogue: 0,0:21:07.25,0:21:08.41,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:21:11.97,0:21:13.57,Default,,0,0,0,,[ALL]\NEW.
+Dialogue: 0,0:21:14.85,0:21:16.29,Default,,0,0,0,,[SNIFFING]
+Dialogue: 0,0:21:17.69,0:21:18.65,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:21:18.73,0:21:20.25,Default,,0,0,0,,EW!
+Dialogue: 0,0:21:20.33,0:21:23.25,Default,,0,0,0,,OH, IT TASTES\NJUST LIKE ZORKA BERRIES.
+Dialogue: 0,0:21:30.41,0:21:31.77,Default,,0,0,0,,MMM...
+Dialogue: 0,0:21:31.85,0:21:34.49,Default,,0,0,0,,SHOULDN'T WE MAYBE\NTRY TO STOP HER?
+Dialogue: 0,0:21:34.57,0:21:36.77,Default,,0,0,0,,THAT STUFF'S\NGOTTA GET CLEANED UP SOMEHOW.
+Dialogue: 0,0:21:38.05,0:21:39.45,Default,,0,0,0,,[STARFIRE]\NDELICIOUS!
+Dialogue: 0,0:21:39.93,0:21:41.61,Default,,0,0,0,,MMM...
+Dialogue: 0,0:21:57.69,0:22:00.09,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:00.17,0:22:03.13,Default,,0,0,0,,IJ' TEEN Tl-TANS, LET'S GO N'
+Dialogue: 0,0:22:03.21,0:22:05.77,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:05.85,0:22:08.61,Default,,0,0,0,,IJ' TEEN Tl-TANS, LET'S GO N'
+Dialogue: 0,0:22:08.69,0:22:11.29,Default,,0,0,0,,IJ' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:11.37,0:22:14.37,Default,,0,0,0,,IJ' TEEN Tl-TANS, LET'S GO N'
